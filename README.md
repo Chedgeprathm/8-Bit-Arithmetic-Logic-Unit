@@ -84,4 +84,4 @@ vvp alu_sim
 
 ## Author
 
-Ishita Chaudhary
+Prathmesh Chedge
